@@ -1,6 +1,6 @@
 # Machine Learning
 
-Machine-learning exercises in Python: exploring data with pandas and Matplotlib, correlation and linear regression, probability distributions, gradient descent, logistic regression and KNN written from scratch, a classification pipeline (KNN, naive Bayes, SVM, decision trees with SMOTE, grid search and PCA) a clustering pipeline (k-means, agglomerative, DBSCAN, spectral, Gaussian mixtures), and a warehouse robot-scheduling study with ant colony optimisation and reinforcement learning. Each folder holds one topic: the exercise sheet where there was one, the tasks typed out, my notebooks or scripts, the data, and notes.
+Machine-learning exercises in Python: exploring data with pandas and Matplotlib, correlation and linear regression, probability distributions, gradient descent, logistic regression and KNN written from scratch, a classification pipeline (KNN, naive Bayes, SVM, decision trees with SMOTE, grid search and PCA) a clustering pipeline (k-means, agglomerative, DBSCAN, spectral, Gaussian mixtures), a warehouse robot-scheduling study with ant colony optimisation and reinforcement learning, and notebooks written while following published tutorials. Each folder holds one topic: the exercise sheet where there was one, the tasks typed out, my notebooks or scripts, the data, and notes.
 
 ## Index
 
@@ -16,6 +16,7 @@ Machine-learning exercises in Python: exploring data with pandas and Matplotlib,
 | 8 | [Lab test 2: classification](08_lab_test_2_classification/) | – | – | [`08_lab_test_2_classification/`](08_lab_test_2_classification/) |
 | 9 | [Lab exam: clustering](09_lab_exam_clustering/) | – | – | [`09_lab_exam_clustering/`](09_lab_exam_clustering/) |
 | 10 | [Warehouse robot scheduling (RMFS)](10_warehouse_robot_scheduling/) | – | – | [`10_warehouse_robot_scheduling/`](10_warehouse_robot_scheduling/) |
+| 11 | [Tutorial follow-along notebooks](11_tutorial_notebooks/) | – | – | [`11_tutorial_notebooks/`](11_tutorial_notebooks/) |
 
 26 worksheet tasks in 4 topics; 24 have an answer in this repository. Folders without tasks hold lab-test and practice work.
 
