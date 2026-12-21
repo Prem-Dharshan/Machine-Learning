@@ -9,6 +9,7 @@
   - `08_lab_test_2_classification/dataset/breast_cancer.*`: Breast Cancer Wisconsin data (UCI Machine Learning Repository).
   - `09_lab_exam_clustering/dataset/winequality-red.csv`: Wine Quality data (Cortez et al., UCI Machine Learning Repository).
   - `09_lab_exam_clustering/dataset/credit_card.csv`, `mall_customers.csv`, `plant.csv`: as supplied for the lab exam.
+- **Paper** (`10_warehouse_robot_scheduling/paper.pdf`): Zhenyi Zhu, Sai Wang and Tuantuan Wang, *Optimizing Robotic Mobile Fulfillment Systems for Order Picking Based on Deep Reinforcement Learning*, Sensors 24(14):4713, 2024, [doi:10.3390/s24144713](https://doi.org/10.3390/s24144713). Open access under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); included unchanged.
 - **References**: some notebooks link the web pages they consulted (for example GeeksforGeeks, BYJU'S, Investopedia); the links are kept in the notebooks.
 
 No third-party code is included.
